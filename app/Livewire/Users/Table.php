@@ -11,12 +11,12 @@ class Table extends Component
 
     public function mount()
     {
-       
         $this->users = User::all();
     }
 
     public function render()
     {
         return view('livewire.users.table');
+
     }
 }
