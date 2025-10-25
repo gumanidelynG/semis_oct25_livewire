@@ -20,10 +20,10 @@
             @error('content') <span class="text-red-500 text-sm">{{ $message }}</span> @enderror
         </div>
         <div class="mb-4">
-  <label for="author" class="block text-gray-700 font-semibold">Author</label>
-  <input type="text" id="author" wire:model="author" class="border rounded w-full p-2" placeholder="Enter author name">
-  @error('author') <span class="text-red-500 text-sm">{{ $message }}</span> @enderror
-</div>
+        <label for="author" class="block text-gray-700 font-semibold">Author</label>
+        <input type="text" id="author" wire:model="author" class="border rounded w-full p-2" placeholder="Enter author name">
+        @error('author') <span class="text-red-500 text-sm">{{ $message }}</span> @enderror
+        </div>
 
 
         <!-- Buttons -->

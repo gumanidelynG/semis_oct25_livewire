@@ -17,7 +17,8 @@ class Table extends Component
     public function refreshPosts()
     {
         // Load posts in ascending order (oldest first)
-        $this->posts = Post::orderBy('created_at', 'asc')->get();
+        $this->posts = Post::latest()
+                ->with('user')->get();
     }
 
     public function render()
